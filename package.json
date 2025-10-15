@@ -1,0 +1,16 @@
+{
+  "name": "figma-to-magnolia",
+  "version": "1.0.0",
+  "description": "Plugin Figma per generare dialoghi Magnolia CMS dai componenti",
+  "main": "code.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "author": "piepaga",
+  "license": "MIT",
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.90.0",
+    "typescript": "^5.3.3"
+  }
+}
